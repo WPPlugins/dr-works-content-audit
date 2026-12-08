@@ -1,0 +1,288 @@
+# Copyright (C) 2026 Dr. Works
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-07T04:44:37+00:00\n"
+"Project-Id-Version: Dr. Works Content Audit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dr-works-content-audit\n"
+"X-Domain: dr-works-content-audit\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: dr-works-content-audit.php:3
+#: includes/class-drworks-admin.php:60
+#: includes/class-drworks-admin.php:232
+msgid "Dr. Works Content Audit"
+msgstr ""
+
+#. Description of the plugin
+#: dr-works-content-audit.php:4
+msgid "Find orphan pages with no internal links, stale posts and thin content, then fix them from one clean report."
+msgstr ""
+
+#. Author of the plugin
+#: dr-works-content-audit.php:8
+#: includes/class-drworks-admin.php:61
+msgid "Dr. Works"
+msgstr ""
+
+#. Author URI of the plugin
+#: dr-works-content-audit.php:9
+msgid "https://profiles.wordpress.org/chrisestradaworks/"
+msgstr ""
+
+#: includes/class-drworks-admin.php:80
+msgid "Report"
+msgstr ""
+
+#. translators: 1: posts scanned so far, 2: total posts.
+#: includes/class-drworks-admin.php:110
+#, php-format
+msgid "Scanned %1$s of %2$s"
+msgstr ""
+
+#: includes/class-drworks-admin.php:111
+msgid "Scan complete. Reloading the report…"
+msgstr ""
+
+#: includes/class-drworks-admin.php:112
+msgid "The scan could not finish. Reload the page and try again."
+msgstr ""
+
+#: includes/class-drworks-admin.php:113
+msgid "Scanning…"
+msgstr ""
+
+#: includes/class-drworks-admin.php:128
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-drworks-admin.php:224
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/class-drworks-admin.php:233
+msgid "Find pages with no incoming links, posts that have gone stale, and thin content. Then open, update or ignore them from one report."
+msgstr ""
+
+#: includes/class-drworks-admin.php:249
+msgid "Search titles"
+msgstr ""
+
+#: includes/class-drworks-admin.php:254
+msgid "No scan yet"
+msgstr ""
+
+#: includes/class-drworks-admin.php:255
+msgid "Press \"Scan my content\" to build your first report. You will see orphan pages, stale posts and thin content in one list."
+msgstr ""
+
+#. translators: %s: number of items.
+#: includes/class-drworks-admin.php:278
+#, php-format
+msgid "%s item is no longer ignored."
+msgid_plural "%s items are no longer ignored."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of items.
+#: includes/class-drworks-admin.php:281
+#, php-format
+msgid "%s item is now ignored."
+msgid_plural "%s items are now ignored."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-drworks-admin.php:297
+msgid "Scan again"
+msgstr ""
+
+#: includes/class-drworks-admin.php:297
+msgid "Scan my content"
+msgstr ""
+
+#. translators: 1: date and time of the last scan, 2: number of posts scanned.
+#: includes/class-drworks-admin.php:304
+#, php-format
+msgid "Last scan: %1$s. %2$s items scanned."
+msgstr ""
+
+#: includes/class-drworks-admin.php:309
+msgid "A scan was interrupted. Press the button to start again."
+msgstr ""
+
+#: includes/class-drworks-admin.php:326
+#: includes/class-drworks-settings.php:137
+msgid "Orphans"
+msgstr ""
+
+#: includes/class-drworks-admin.php:327
+#: includes/class-drworks-list-table.php:267
+#: includes/class-drworks-settings.php:138
+msgid "Stale"
+msgstr ""
+
+#: includes/class-drworks-admin.php:328
+#: includes/class-drworks-list-table.php:270
+#: includes/class-drworks-settings.php:139
+msgid "Thin"
+msgstr ""
+
+#: includes/class-drworks-admin.php:331
+msgid "No other page, post, menu or widget links to these."
+msgstr ""
+
+#. translators: %d: number of months.
+#: includes/class-drworks-admin.php:333
+#, php-format
+msgid "Not updated in %d month."
+msgid_plural "Not updated in %d months."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of words.
+#: includes/class-drworks-admin.php:335
+#, php-format
+msgid "Fewer than %d word."
+msgid_plural "Fewer than %d words."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-drworks-admin.php:367
+msgid "Settings"
+msgstr ""
+
+#: includes/class-drworks-admin.php:373
+#: includes/class-drworks-admin.php:374
+msgid "Content to scan"
+msgstr ""
+
+#: includes/class-drworks-admin.php:384
+msgid "Changes to this list apply the next time you scan."
+msgstr ""
+
+#: includes/class-drworks-admin.php:387
+msgid "Stale after (months)"
+msgstr ""
+
+#: includes/class-drworks-admin.php:395
+msgid "Thin below (words)"
+msgstr ""
+
+#: includes/class-drworks-admin.php:404
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-drworks-admin.php:407
+msgid "Links are read from saved content, menus and widgets. Nothing is sent to any other site."
+msgstr ""
+
+#. translators: %d: number of posts scanned.
+#: includes/class-drworks-cli.php:36
+#, php-format
+msgid "Scanned %d item."
+msgid_plural "Scanned %d items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-drworks-list-table.php:65
+msgid "Title"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:66
+msgid "Type"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:67
+msgid "Issues"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:68
+msgid "Links in"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:69
+msgid "Links out"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:70
+msgid "Words"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:71
+msgid "Last modified"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:128
+#: includes/class-drworks-list-table.php:248
+msgid "Stop ignoring"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:131
+#: includes/class-drworks-list-table.php:248
+msgid "Ignore"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:184
+msgid "Nothing needs attention. Every scanned item has incoming links, is recent, and has enough text."
+msgstr ""
+
+#: includes/class-drworks-list-table.php:187
+msgid "No items in this view."
+msgstr ""
+
+#: includes/class-drworks-list-table.php:208
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:217
+msgid "Edit"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:226
+msgid "View"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:264
+msgid "Orphan"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:273
+msgid "No issues"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:322
+msgid "Filter by type"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:324
+msgid "All types"
+msgstr ""
+
+#: includes/class-drworks-list-table.php:338
+msgid "Filter"
+msgstr ""
+
+#. translators: If your word count is based on single characters (such as East Asian characters), enter 'characters_excluding_spaces' or 'characters_including_spaces'. Otherwise, enter 'words'. Do not translate into your own language.
+#: includes/class-drworks-scanner.php:259
+msgctxt "Word count type. Do not translate!"
+msgid "words"
+msgstr ""
+
+#: includes/class-drworks-settings.php:136
+msgid "Needs attention"
+msgstr ""
+
+#: includes/class-drworks-settings.php:140
+msgid "Ignored"
+msgstr ""
+
+#: includes/class-drworks-settings.php:141
+msgid "All scanned"
+msgstr ""
